@@ -1,7 +1,7 @@
 # 2027 US New Grad & Entry-Level Jobs
 
 <p align="center">
-  <img src="https://img.shields.io/badge/57%20US%20Jobs-2563EB?style=for-the-badge" alt="57 US Jobs">
+  <img src="https://img.shields.io/badge/62%20US%20Jobs-2563EB?style=for-the-badge" alt="62 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-New-Grad-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-New-Grad-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,12 +11,12 @@
   </a>
 </p>
 
-Daily updated list of 2027 US new graduate and entry-level roles across tech, finance, accounting, marketing, engineering, healthcare, and legal. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of 2027 US new graduate and entry-level roles across tech, finance, accounting, marketing, engineering, healthcare, and legal. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (57 active: [Top US Employers](#featured-employers), [All Companies](#all-companies))
-- [Remote (US)](REMOTE.md) (1 active)
+- [All US Openings](README.md) (62 active: [Top US Employers](#featured-employers), [All Companies](#all-companies))
+- [Remote (US)](REMOTE.md) (3 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
 - [Structured JSON Feed](data/jobs.json)
 
@@ -46,7 +46,10 @@ Daily updated list of 2027 US new graduate and entry-level roles across tech, fi
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Sfgiants</strong> | Baseball Operations Associate Analyst | Papago, AZ | - | <a href="https://jobs.lever.co/sfgiants/63aa5938-8b11-4dd5-83cb-8163c278a854"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 16d |
+| <strong>Arch Solutions</strong> | Field Service Engineer (Imaging) - Level 1 | Oklahoma (Remote) | - | <a href="https://jobs.ashbyhq.com/arch-solutions/3084015b-4aeb-40f0-a69c-c579f6c44eca/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 20d |
 | <strong>Fluxergy 2</strong> | Manufacturing Operator I | Irvine, CA | - | <a href="https://jobs.lever.co/fluxergy-2/c81eeefe-9075-492c-9998-8b256929c9b1"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
+| <strong>Pivotenergy</strong> | Solar Development Engineer I | Denver, CO +3 (Remote) | $80k–$100k | <a href="https://jobs.lever.co/pivotenergy/d7063652-ef26-4d2b-9367-d52d549ca98c"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Astro Mechanica</strong> | Airframe Build Engineer (Early Career) | San Francisco, CA | $120k–$130k | <a href="https://jobs.ashbyhq.com/Astro-Mechanica/ae3bd675-ad9d-4980-a1f5-56c3f1a6448a/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>E Source</strong> | Associate Consultant, Customer Energy Solutions | United States | - | <a href="https://jobs.ashbyhq.com/e-source/96d3d654-96d5-459b-b320-f96a6fccb8c8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Eyebot</strong> | Junior Vision Engineer | Boston, MA | - | <a href="https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
@@ -84,7 +87,9 @@ Daily updated list of 2027 US new graduate and entry-level roles across tech, fi
 | <strong>Northwoodspace</strong> | Software Engineer- Early Career (Platform) | Torrance, CA | $123k–$140k | <a href="https://jobs.ashbyhq.com/northwoodspace/f7b9e8d5-7368-4a54-b445-ff647f12b1b6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 61d |
 | <strong>Economicmodeling</strong> | Account Executive I - 1096 (Moscow, ID) | Moscow, ID | - | <a href="https://jobs.lever.co/economicmodeling/a4b9313c-b668-492b-a337-f02bad316c05"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
 | <strong>Antares</strong> | Build Engineer I/II - Space | Los Angeles, CA | $90k–$185k | <a href="https://jobs.ashbyhq.com/Antares/f3a4b06e-3d83-4c2b-9091-9a0cb9025d7f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 70d |
+| <strong>Lexeotx</strong> | Scientist I/II, Modality Engineering | New York, NY | $111k–$150k | <a href="https://jobs.lever.co/lexeotx/ac1993d3-3b8f-448a-b249-3654acb350a0"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 70d |
 | <strong>Nexxen</strong> | Strategic Account Manager I or II (SSP/ Publishers) | New York, NY | - | <a href="https://jobs.ashbyhq.com/nexxen/34d3c0c6-5915-471b-8034-fa8ce6c2d555/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 70d |
+| <strong>Neighbor</strong> | UX Designer (Junior, Mid and Senior Level Opportunities Available) | Lehi, UT | - | <a href="https://jobs.lever.co/neighbor/0675efab-252a-49ea-931c-664bf9e49b7f"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 74d |
 | <strong>Ntt Data Aivista</strong> | Member of Technical Staff - Enterprise Engineering I | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/ntt-data-aivista/eef8b2f4-c13e-4e28-80c0-3008d3937991/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 78d |
 | <strong>Aurelian</strong> | Software Engineer (New Grad) | Seattle, WA | $100k–$130k | <a href="https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 82d |
 | <strong>Iambic Therapeutics</strong> | Sr Associate Scientist I or II, Medicinal Chemistry | San Diego, CA | $84k–$120k | <a href="https://jobs.ashbyhq.com/iambic-therapeutics/6ba365c2-2542-41c0-9674-ec529ea4a218/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 86d |
