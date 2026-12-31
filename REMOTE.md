@@ -2,13 +2,13 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/3%20US%20Jobs-2563EB?style=for-the-badge" alt="3 US Jobs">
-  <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
+  <img src="https://img.shields.io/badge/Updated-2026--12--31-10B981?style=for-the-badge" alt="Updated 2026-12-31">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-New-Grad-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-New-Grad-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US New Grad & Entry-Level Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
+[Back to 2027 US New Grad & Entry-Level Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-31 06:33 UTC*
 
 ---
 
@@ -17,6 +17,6 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
-| <strong>Arch Solutions</strong> | Field Service Engineer (Imaging) - Level 1 | Oklahoma (Remote) | - | <a href="https://jobs.ashbyhq.com/arch-solutions/3084015b-4aeb-40f0-a69c-c579f6c44eca/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 20d |
-| <strong>Pivotenergy</strong> | Solar Development Engineer I | Denver, CO +3 (Remote) | $80k–$100k | <a href="https://jobs.lever.co/pivotenergy/d7063652-ef26-4d2b-9367-d52d549ca98c"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
+| <strong>Arch Solutions</strong> | Field Service Engineer (Imaging) - Level 1 | Oklahoma (Remote) | - | <a href="https://jobs.ashbyhq.com/arch-solutions/3084015b-4aeb-40f0-a69c-c579f6c44eca/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 21d |
+| <strong>Pivotenergy</strong> | Solar Development Engineer I | Denver, CO +3 (Remote) | $80k–$100k | <a href="https://jobs.lever.co/pivotenergy/d7063652-ef26-4d2b-9367-d52d549ca98c"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
 | <a href="https://ramp.com"><strong>Ramp</strong></a> | University Grad \| Customer Experience Associate | New York, NY +1 (Remote) | $60k–$70k | <a href="https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 54d |
