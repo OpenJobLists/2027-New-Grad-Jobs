@@ -1,8 +1,8 @@
 {
   "organization": "OpenJobLists",
   "repository": "2027-New-Grad-Jobs",
-  "updated_at": "2026-12-31T06:33:50Z",
-  "total_active": 62,
+  "updated_at": "2027-01-01T08:30:52Z",
+  "total_active": 60,
   "jobs": [
     {
       "company": "Sfgiants",
@@ -1262,48 +1262,6 @@
       "source": "ashby",
       "first_seen": "2026-12-09",
       "posted_at": "2026-09-04",
-      "status": "active"
-    },
-    {
-      "company": "Applied",
-      "title": "Cybersecurity Software Engineer - New Grad (2027)",
-      "category": "cybersecurity",
-      "specialty": "security-engineering",
-      "onet_code": "15-1212.00",
-      "employment_type": "full-time",
-      "experience_level": "new-grad",
-      "country": "US",
-      "location": "Sunnyvale, CA",
-      "remote": false,
-      "salary_min": 130000.0,
-      "salary_max": 158000.0,
-      "salary_text": "$130k–$158k",
-      "visa_sponsorship": null,
-      "apply_url": "https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e/application",
-      "source": "ashby",
-      "first_seen": "2026-12-09",
-      "posted_at": "2026-09-02",
-      "status": "active"
-    },
-    {
-      "company": "Applied",
-      "title": "Forward Deployed Engineer - New Grad (2027)",
-      "category": "software-engineering",
-      "specialty": "software-development",
-      "onet_code": "15-1252.00",
-      "employment_type": "full-time",
-      "experience_level": "new-grad",
-      "country": "US",
-      "location": "Sunnyvale, CA",
-      "remote": false,
-      "salary_min": 130000.0,
-      "salary_max": 158000.0,
-      "salary_text": "$130k–$158k",
-      "visa_sponsorship": null,
-      "apply_url": "https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application",
-      "source": "ashby",
-      "first_seen": "2026-12-09",
-      "posted_at": "2026-09-02",
       "status": "active"
     }
   ]
